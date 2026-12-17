@@ -1,0 +1,16 @@
+// Write a function that returns the number of elements in the linked list that's
+// passed to it.
+
+// You must use the following structure, and turn it in as a file called
+// ft_list.h:
+
+// typedef struct    s_list
+// {
+//     struct s_list *next;
+//     void          *data;
+// }                 t_list;
+
+int	ft_list_size(t_list *begin_list)
+{
+	
+}
